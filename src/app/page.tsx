@@ -5,6 +5,7 @@
 import PageClient from "./components/PageClient";
 import FounderSection from "./components/FounderSection";
 import ContactSection from "./components/ContactSection";
+import AppDownloadSection from "./components/AppDownloadSection";
 import SiteFooter from "./components/SiteFooter";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <PageClient />
       <FounderSection />
       <ContactSection />
+      <AppDownloadSection />
       <SiteFooter />
     </div>
   );
