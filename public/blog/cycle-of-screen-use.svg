@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" font-family="'Helvetica Neue', Arial, sans-serif">
+  <!-- Background -->
+  <rect width="900" height="680" fill="#E8EEF6" rx="16"/>
+
+  <!-- Title -->
+  <text x="450" y="52" text-anchor="middle" font-size="27" font-weight="900" fill="#1a1a2e" letter-spacing="0.5">THE CYCLE OF PROBLEMATIC</text>
+  <text x="450" y="86" text-anchor="middle" font-size="27" font-weight="900" fill="#1a1a2e" letter-spacing="0.5">SCREEN USE</text>
+
+  <!-- ======= BOX 1: Internal Distress (top-left, orange) ======= -->
+  <!-- Body -->
+  <rect x="48" y="128" width="334" height="185" rx="13" fill="#FFF5E0"/>
+  <!-- Header (top-rounded only via clip) -->
+  <clipPath id="c1"><rect x="48" y="128" width="334" height="185" rx="13"/></clipPath>
+  <rect x="48" y="128" width="334" height="50" fill="#F5911E" clip-path="url(#c1)"/>
+  <!-- Header text -->
+  <text x="215" y="159" text-anchor="middle" font-size="15.5" font-weight="800" fill="white">1. INTERNAL DISTRESS</text>
+  <!-- Bullets -->
+  <circle cx="78" cy="211" r="5" fill="#F5911E"/>
+  <text x="93" y="216" font-size="13.5" fill="#444">Boredom, Anxiety, &amp; Distress</text>
+  <circle cx="78" cy="248" r="5" fill="#F5911E"/>
+  <text x="93" y="253" font-size="13.5" fill="#444">Early Life Instability</text>
+
+  <!-- ======= BOX 2: Compulsive Use (top-right, blue) ======= -->
+  <rect x="518" y="128" width="334" height="185" rx="13" fill="#DDF0FF"/>
+  <clipPath id="c2"><rect x="518" y="128" width="334" height="185" rx="13"/></clipPath>
+  <rect x="518" y="128" width="334" height="50" fill="#4A8DC8" clip-path="url(#c2)"/>
+  <text x="685" y="159" text-anchor="middle" font-size="15.5" font-weight="800" fill="white">2. COMPULSIVE USE</text>
+  <circle cx="548" cy="211" r="5" fill="#4A8DC8"/>
+  <text x="563" y="216" font-size="13.5" fill="#444">Emotional Escape &amp; Relief</text>
+  <circle cx="548" cy="243" r="5" fill="#4A8DC8"/>
+  <text x="563" y="248" font-size="13.5" fill="#444">Dopamine-Seeking</text>
+  <circle cx="548" cy="275" r="5" fill="#4A8DC8"/>
+  <text x="563" y="280" font-size="13.5" fill="#444">Frequent Checking &amp; FOMO</text>
+
+  <!-- ======= BOX 3: Biological Toll (bottom-right, dark) ======= -->
+  <rect x="518" y="367" width="334" height="185" rx="13" fill="#D5E2EC"/>
+  <clipPath id="c3"><rect x="518" y="367" width="334" height="185" rx="13"/></clipPath>
+  <rect x="518" y="367" width="334" height="50" fill="#2E5068" clip-path="url(#c3)"/>
+  <text x="685" y="398" text-anchor="middle" font-size="15.5" font-weight="800" fill="white">3. BIOLOGICAL TOLL</text>
+  <circle cx="548" cy="450" r="5" fill="#2E5068"/>
+  <text x="563" y="455" font-size="13.5" fill="#444">Sleep Deprivation</text>
+  <circle cx="548" cy="483" r="5" fill="#2E5068"/>
+  <text x="563" y="488" font-size="13.5" fill="#444">Brain &amp; Attention Fatigue</text>
+
+  <!-- ======= BOX 4: Social Erosion (bottom-left, grey) ======= -->
+  <rect x="48" y="367" width="334" height="185" rx="13" fill="#D8E4EC"/>
+  <clipPath id="c4"><rect x="48" y="367" width="334" height="185" rx="13"/></clipPath>
+  <rect x="48" y="367" width="334" height="50" fill="#5A6E7A" clip-path="url(#c4)"/>
+  <text x="215" y="398" text-anchor="middle" font-size="15.5" font-weight="800" fill="white">4. SOCIAL EROSION</text>
+  <circle cx="78" cy="450" r="5" fill="#5A6E7A"/>
+  <text x="93" y="455" font-size="13.5" fill="#444">Reduced Face-to-Face Time</text>
+  <circle cx="78" cy="483" r="5" fill="#5A6E7A"/>
+  <text x="93" y="488" font-size="13.5" fill="#444">Weakened Social Skills</text>
+  <circle cx="78" cy="516" r="5" fill="#5A6E7A"/>
+  <text x="93" y="521" font-size="13.5" fill="#444">Loss of Self-Regulation</text>
+
+  <!-- ======= ARROWS ======= -->
+
+  <!-- ESCAPE arrow: Box1 right → Box2 left (top, y≈195) -->
+  <defs>
+    <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 Z" fill="#666"/>
+    </marker>
+    <marker id="ahrev" markerWidth="8" markerHeight="8" refX="2" refY="3" orient="auto-start-reverse">
+      <path d="M8,0 L8,6 L0,3 Z" fill="#666"/>
+    </marker>
+  </defs>
+
+  <!-- ESCAPE: right-pointing arrow from box1 to box2 -->
+  <line x1="386" y1="196" x2="512" y2="196" stroke="#666" stroke-width="2.5" marker-end="url(#ah)"/>
+  <!-- Return curve (loop back, below) -->
+  <path d="M516,230 C490,260 410,260 386,230" fill="none" stroke="#666" stroke-width="2.5" marker-end="url(#ahrev)"/>
+  <!-- ESCAPE label -->
+  <text x="449" y="189" text-anchor="middle" font-size="12.5" font-weight="700" fill="#555" letter-spacing="1">ESCAPE</text>
+
+  <!-- DOWN arrow: Box2 bottom → Box3 top (right side, x≈685) -->
+  <line x1="685" y1="317" x2="685" y2="361" stroke="#666" stroke-width="2.5" marker-end="url(#ah)"/>
+
+  <!-- LOST PLAY: left-pointing arrow from box3 to box4 (bottom, y≈460) -->
+  <line x1="514" y1="484" x2="388" y2="484" stroke="#666" stroke-width="2.5" marker-end="url(#ah)"/>
+  <!-- LOST PLAY label -->
+  <text x="449" y="478" text-anchor="middle" font-size="12.5" font-weight="700" fill="#555" letter-spacing="1">LOST PLAY</text>
+
+  <!-- MORE DISTRESS: up arrow from box4 to box1 (left side, x≈215) -->
+  <line x1="215" y1="361" x2="215" y2="317" stroke="#666" stroke-width="2.5" marker-end="url(#ah)"/>
+  <!-- MORE DISTRESS label -->
+  <text x="215" y="348" text-anchor="middle" font-size="12" font-weight="700" fill="#555" letter-spacing="0.5" transform="rotate(-90 215 348)">MORE DISTRESS</text>
+
+  <!-- SELF-REINFORCING LOOP label in center -->
+  <!-- Clockwise arc top-half -->
+  <path d="M390,312 C390,285 510,285 510,312" fill="none" stroke="#555" stroke-width="2" marker-end="url(#ah)"/>
+  <!-- Clockwise arc bottom-half -->
+  <path d="M510,368 C510,395 390,395 390,368" fill="none" stroke="#555" stroke-width="2" marker-end="url(#ah)"/>
+  <!-- Center label -->
+  <text x="450" y="336" text-anchor="middle" font-size="12" font-weight="700" fill="#444" letter-spacing="0.5">SELF-REINFORCING</text>
+  <text x="450" y="352" text-anchor="middle" font-size="12" font-weight="700" fill="#444" letter-spacing="0.5">LOOP</text>
+</svg>
