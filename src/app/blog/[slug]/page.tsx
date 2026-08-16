@@ -6,7 +6,7 @@ import SamtalLogo from "../../components/SamtalLogo";
 import { posts, getPost } from "../posts";
 
 export function generateStaticParams() {
-  return posts.map((p) => ({ slug: p.slug }));
+  return posts.filter((p) => !p.hidden).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {

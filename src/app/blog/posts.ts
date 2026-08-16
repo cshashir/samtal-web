@@ -10,6 +10,7 @@ export type Post = {
   imageAlt?: string;
   imageWidth?: number;
   imageHeight?: number;
+  hidden?: boolean;   // set true to exclude from the blog listing (post URL still resolves)
 };
 
 export const posts: Post[] = [
@@ -185,6 +186,7 @@ Samtal was built on this insight. Rather than just giving you timers and blocker
   },
   {
     slug: "iit-bombay-research-digital-wellbeing",
+    hidden: true,
     title: "What IIT Bombay Research Taught Me About Digital Wellbeing",
     excerpt:
       "As a researcher at IIT Bombay, I studied how digital habits form in adolescents. The findings changed how I approach my own child's screen time entirely.",

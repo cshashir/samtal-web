@@ -63,7 +63,7 @@ export default function BlogPage() {
       {/* Posts */}
       <section className="py-16 px-6">
         <div className="max-w-4xl mx-auto grid gap-8">
-          {posts.map((post) => (
+          {posts.filter((post) => !post.hidden).map((post) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
