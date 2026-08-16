@@ -8,6 +8,8 @@ export type Post = {
   content: string; // supports **bold**, ## headings, ### subheadings, \n\n paragraphs
   image?: string;     // optional path shown after the excerpt, e.g. /blog/my-diagram.svg
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
 };
 
 export const posts: Post[] = [
@@ -69,8 +71,10 @@ Samtal's AI coaching gives you the language to have that conversation: turning t
     date: "2026-08-05",
     readMin: 7,
     tag: "Research",
-    image: "/blog/rules-backfire.svg",
+    image: "/blog/rules-backfire.webp",
     imageAlt: "Five-panel diagram showing why traditional screen time rules backfire: The Autonomy Threat, Bypassing & Eroded Trust, Compulsion Escalation, The Coping Vacuum, and Robbing Resilience — each with its consequence.",
+    imageWidth: 1400,
+    imageHeight: 1200,
     content: `When screen time feels out of control, a parent's first instinct is often to lay down the law: install a heavy-duty blocking app, set strict time limits, or confiscate the phone entirely. It feels decisive. It feels like taking control.
 
 But child development research reveals a surprising truth: **rigid, one-sided rules usually backfire**. Instead of solving the problem, dictatorial screen rules often trigger fierce resistance and can actually make a child more dependent on their devices. Here is why — and what is really going on beneath the surface.

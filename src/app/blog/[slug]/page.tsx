@@ -148,9 +148,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <Image
                 src={post.image}
                 alt={post.imageAlt ?? ""}
-                width={720}
-                height={520}
-                className="w-full rounded-2xl shadow-md border border-blue-100"
+                width={post.imageWidth ?? 720}
+                height={post.imageHeight ?? 480}
+                className="w-full h-auto rounded-2xl shadow-md border border-blue-100"
               />
             )}
             {post.imageAlt && (
