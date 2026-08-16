@@ -136,13 +136,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* Optional diagram / hero image */}
         {post.image && (
           <figure className="mb-10">
-            <Image
-              src={post.image}
-              alt={post.imageAlt ?? ""}
-              width={720}
-              height={520}
-              className="w-full rounded-2xl shadow-md border border-blue-100"
-            />
+            {post.image.endsWith(".svg") ? (
+              // next/image optimization returns 400 for SVGs — use native img instead
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={post.image}
+                alt={post.imageAlt ?? ""}
+                className="w-full rounded-2xl shadow-md border border-blue-100"
+              />
+            ) : (
+              <Image
+                src={post.image}
+                alt={post.imageAlt ?? ""}
+                width={720}
+                height={520}
+                className="w-full rounded-2xl shadow-md border border-blue-100"
+              />
+            )}
             {post.imageAlt && (
               <figcaption className="mt-3 text-sm text-gray-400 text-center italic">
                 {post.imageAlt}
