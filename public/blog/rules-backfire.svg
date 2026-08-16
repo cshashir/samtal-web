@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 730" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif">
+
+  <!-- Background -->
+  <rect width="900" height="730" fill="#f0f7ff" rx="16"/>
+
+  <!-- Title -->
+  <text x="450" y="50" text-anchor="middle" font-size="24" font-weight="800" fill="#1e3a8a">Why Traditional &#x2018;Screen Time Rules&#x2019; Backfire</text>
+
+  <!-- Subtitle -->
+  <text x="450" y="74" text-anchor="middle" font-size="12" fill="#6b7280" font-style="italic">Unilateral, restrictive parenting strategies create a paradoxical cycle of resistance and increased digital dependency.</text>
+
+  <!-- ========== BOX 1: The Autonomy Threat (brand blue) ========== -->
+  <rect x="20" y="95" width="420" height="235" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <!-- Number badge -->
+  <rect x="32" y="107" width="28" height="28" rx="6" fill="#2563eb"/>
+  <text x="46" y="126" text-anchor="middle" font-size="14" font-weight="800" fill="white">1</text>
+  <!-- Title -->
+  <text x="68" y="126" font-size="16" font-weight="800" fill="#1e3a8a">The Autonomy Threat</text>
+  <!-- Bold subtitle -->
+  <text x="34" y="155" font-size="12.5" font-weight="700" fill="#1e40af">Adolescents have a powerful developmental</text>
+  <text x="34" y="171" font-size="12.5" font-weight="700" fill="#1e40af">drive for independence.</text>
+  <!-- Body text -->
+  <text x="34" y="197" font-size="12" fill="#374151">Unilateral, dictatorial rules are perceived</text>
+  <text x="34" y="213" font-size="12" fill="#374151">as threats to personal agency, triggering</text>
+  <text x="34" y="229" font-size="12" fill="#374151">natural behavioral defiance to assert</text>
+  <text x="34" y="245" font-size="12" fill="#374151">control.</text>
+  <!-- Consequence badge -->
+  <rect x="34" y="265" width="192" height="26" rx="5" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="130" y="282" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">CONSEQUENCE: Defiant Rebellion</text>
+
+  <!-- ========== BOX 2: Bypassing &amp; Eroded Trust (teal) ========== -->
+  <rect x="460" y="95" width="420" height="235" rx="10" fill="#ccfbf1" stroke="#14b8a6" stroke-width="2"/>
+  <!-- Number badge -->
+  <rect x="472" y="107" width="28" height="28" rx="6" fill="#0d9488"/>
+  <text x="486" y="126" text-anchor="middle" font-size="14" font-weight="800" fill="white">2</text>
+  <!-- Title -->
+  <text x="508" y="126" font-size="16" font-weight="800" fill="#134e4a">Bypassing &amp; Eroded Trust</text>
+  <!-- Bold subtitle -->
+  <text x="474" y="155" font-size="12.5" font-weight="700" fill="#0f766e">Strict technological restrictions encourage</text>
+  <text x="474" y="171" font-size="12.5" font-weight="700" fill="#0f766e">covert behavior.</text>
+  <!-- Body text -->
+  <text x="474" y="197" font-size="12" fill="#374151">Adolescents easily find and share technical</text>
+  <text x="474" y="213" font-size="12" fill="#374151">workarounds to bypass parental filters,</text>
+  <text x="474" y="229" font-size="12" fill="#374151">shifting the problem online and destroying</text>
+  <text x="474" y="245" font-size="12" fill="#374151">parental transparency.</text>
+  <!-- Consequence badge -->
+  <rect x="474" y="265" width="200" height="26" rx="5" fill="none" stroke="#14b8a6" stroke-width="1.5"/>
+  <text x="574" y="282" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">CONSEQUENCE: Underground Behavior</text>
+
+  <!-- ========== BOX 3: Compulsion Escalation (indigo) ========== -->
+  <rect x="20" y="346" width="420" height="235" rx="10" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+  <!-- Number badge -->
+  <rect x="32" y="358" width="28" height="28" rx="6" fill="#6366f1"/>
+  <text x="46" y="377" text-anchor="middle" font-size="14" font-weight="800" fill="white">3</text>
+  <!-- Title -->
+  <text x="68" y="377" font-size="16" font-weight="800" fill="#312e81">Compulsion Escalation</text>
+  <!-- Bold subtitle -->
+  <text x="34" y="406" font-size="12.5" font-weight="700" fill="#4338ca">Rigid external control actively prevents</text>
+  <text x="34" y="422" font-size="12.5" font-weight="700" fill="#4338ca">internal self-regulation.</text>
+  <!-- Body text -->
+  <text x="34" y="448" font-size="12" fill="#374151">Longitudinal data shows that rigid parental</text>
+  <text x="34" y="464" font-size="12" fill="#374151">control software predicts a higher risk of</text>
+  <text x="34" y="480" font-size="12" fill="#374151">compulsive internet use later, as teens fail</text>
+  <text x="34" y="496" font-size="12" fill="#374151">to learn self-control.</text>
+  <!-- Consequence badge -->
+  <rect x="34" y="516" width="212" height="26" rx="5" fill="none" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="140" y="533" text-anchor="middle" font-size="11" font-weight="700" fill="#4f46e5">CONSEQUENCE: Increased Addiction Risk</text>
+
+  <!-- ========== BOX 4: The Coping Vacuum (sky blue) ========== -->
+  <rect x="460" y="346" width="420" height="235" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <!-- Number badge -->
+  <rect x="472" y="358" width="28" height="28" rx="6" fill="#0284c7"/>
+  <text x="486" y="377" text-anchor="middle" font-size="14" font-weight="800" fill="white">4</text>
+  <!-- Title -->
+  <text x="508" y="377" font-size="16" font-weight="800" fill="#0c4a6e">The Coping Vacuum</text>
+  <!-- Bold subtitle -->
+  <text x="474" y="406" font-size="12.5" font-weight="700" fill="#075985">Screen use is often a symptom of underlying</text>
+  <text x="474" y="422" font-size="12.5" font-weight="700" fill="#075985">emotional distress.</text>
+  <!-- Body text -->
+  <text x="474" y="448" font-size="12" fill="#374151">Locking devices removes the adolescent&#x27;s</text>
+  <text x="474" y="464" font-size="12" fill="#374151">primary (albeit maladaptive) coping tool for</text>
+  <text x="474" y="480" font-size="12" fill="#374151">social anxiety or boredom without replacing</text>
+  <text x="474" y="496" font-size="12" fill="#374151">it with healthier strategies.</text>
+  <!-- Consequence badge -->
+  <rect x="474" y="516" width="208" height="26" rx="5" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="578" y="533" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">CONSEQUENCE: Emotional Dysregulation</text>
+
+  <!-- ========== BOX 5: Robbing Resilience (teal-green) — full width ========== -->
+  <rect x="20" y="597" width="860" height="112" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+  <!-- Number badge -->
+  <rect x="32" y="609" width="28" height="28" rx="6" fill="#059669"/>
+  <text x="46" y="628" text-anchor="middle" font-size="14" font-weight="800" fill="white">5</text>
+  <!-- Title -->
+  <text x="68" y="628" font-size="16" font-weight="800" fill="#064e3b">Robbing Resilience</text>
+  <!-- Bold subtitle -->
+  <text x="68" y="651" font-size="12.5" font-weight="700" fill="#065f46">Bans prevent children from learning to navigate digital risks safely.</text>
+  <!-- Body text (left portion, staying clear of consequence badge) -->
+  <text x="68" y="672" font-size="12" fill="#374151">Absolute restriction fails to prepare children for adult digital life.</text>
+  <text x="68" y="688" font-size="12" fill="#374151">Adolescents need guided, low-stakes exposure to build active risk-coping skills.</text>
+  <!-- Consequence badge (right side, vertically centered in box) -->
+  <rect x="598" y="643" width="264" height="26" rx="5" fill="none" stroke="#059669" stroke-width="1.5"/>
+  <text x="730" y="660" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">CONSEQUENCE: Erosion of Digital Competence</text>
+
+  <!-- Source -->
+  <text x="450" y="722" text-anchor="middle" font-size="11" fill="#9ca3af">Source: Dr. Diana Divecha (Autonomy &amp; Parenting Dynamics) | Latvia Longitudinal Study on Parental Controls</text>
+
+</svg>
