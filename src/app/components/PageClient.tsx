@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -8,18 +7,17 @@ import {
   Users,
   TrendingUp,
   Sparkles,
-  X,
 } from "lucide-react";
 import SamtalLogo from "./SamtalLogo";
-import EarlyAccessModal from "./EarlyAccessModal";
 import SocialProofStrip from "./SocialProofStrip";
 
-export default function PageClient() {
-  const [modalOpen, setModalOpen] = useState(false);
+function scrollToApp() {
+  document.getElementById("get-the-app")?.scrollIntoView({ behavior: "smooth" });
+}
 
+export default function PageClient() {
   return (
     <>
-      {modalOpen && <EarlyAccessModal onClose={() => setModalOpen(false)} />}
 
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur-lg border-b border-blue-100">
@@ -48,10 +46,10 @@ export default function PageClient() {
               animate={{ opacity: 1, x: 0 }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              onClick={() => setModalOpen(true)}
+              onClick={scrollToApp}
               className="px-6 py-2.5 bg-gradient-to-r from-blue-600 to-teal-500 text-white rounded-full font-medium hover:shadow-lg transition-shadow"
             >
-              Join Early Access
+              Get the App
             </motion.button>
           </div>
         </div>
@@ -84,10 +82,10 @@ export default function PageClient() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => setModalOpen(true)}
+                onClick={scrollToApp}
                 className="px-8 py-4 bg-gradient-to-r from-blue-600 to-teal-500 text-white rounded-full font-semibold text-lg hover:shadow-xl transition-all flex items-center justify-center gap-2"
               >
-                Join Early Access
+                Get the App
                 <ArrowRight size={20} />
               </motion.button>
               <motion.button

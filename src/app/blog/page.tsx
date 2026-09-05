@@ -1,6 +1,7 @@
 // Server component — no "use client"
 import Link from "next/link";
 import SamtalLogo from "../components/SamtalLogo";
+import AppDownloadSection from "../components/AppDownloadSection";
 import { posts } from "./posts";
 
 function tagColor(tag: string) {
@@ -36,10 +37,10 @@ export default function BlogPage() {
             </span>
           </Link>
           <Link
-            href="/"
+            href="/#get-the-app"
             className="px-6 py-2.5 bg-gradient-to-r from-blue-600 to-teal-500 text-white rounded-full font-medium hover:shadow-lg transition-shadow text-sm"
           >
-            Join Early Access
+            Get the App
           </Link>
         </div>
       </nav>
@@ -94,24 +95,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 px-6 bg-gradient-to-b from-white to-blue-50">
-        <div className="max-w-2xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-blue-900 mb-4">
-            Want early access to Samtal?
-          </h2>
-          <p className="text-gray-600 mb-8">
-            Join families already on the waitlist and be the first to experience
-            AI-powered screen time coaching.
-          </p>
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-teal-500 text-white rounded-full font-semibold text-lg hover:shadow-xl transition-all"
-          >
-            Join Early Access
-          </Link>
-        </div>
-      </section>
+      <AppDownloadSection />
 
       {/* Footer */}
       <footer className="py-10 px-6 bg-blue-900 text-center">

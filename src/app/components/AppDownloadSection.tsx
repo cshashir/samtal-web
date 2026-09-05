@@ -6,7 +6,7 @@ const PLAY_STORE_URL =
 
 export default function AppDownloadSection() {
   return (
-    <section className="py-20 px-6 bg-white">
+    <section id="get-the-app" className="py-20 px-6 bg-white">
       <div className="max-w-4xl mx-auto">
         {/* Heading */}
         <div className="text-center mb-12">
