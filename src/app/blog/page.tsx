@@ -7,7 +7,8 @@ import { posts } from "./posts";
 function tagColor(tag: string) {
   if (tag === "Research") return "bg-purple-100 text-purple-700";
   if (tag === "Founder Story") return "bg-teal-100 text-teal-700";
-  return "bg-blue-100 text-blue-700";
+  if (tag === "Product") return "bg-blue-100 text-blue-700";
+  return "bg-gray-100 text-gray-700";
 }
 
 function formatDate(iso: string) {
