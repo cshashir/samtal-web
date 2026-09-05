@@ -7,6 +7,7 @@ import {
   Users,
   TrendingUp,
   Sparkles,
+  X,
 } from "lucide-react";
 import SamtalLogo from "./SamtalLogo";
 import SocialProofStrip from "./SocialProofStrip";
